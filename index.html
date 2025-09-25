@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- <h1>JavaScript Assignments (Ch 35–38)</h1>
+  <p>Click the buttons to run each function. Check results below or in console.</p>
+
+  <button onclick="showDateTime()">1. Show Date & Time</button><br><br>
+  <button onclick="greetUser('John','Doe')">2. Greet User</button><br><br>
+  <button onclick="alert(addNumbers(5,7))">3. Add Numbers</button><br><br>
+  <button onclick="alert(calculator(10,2,'*'))">4. Calculator</button><br><br>
+  <button onclick="alert(square(6))">5. Square</button><br><br>
+  <button onclick="alert(factorial(5))">6. Factorial</button><br><br>
+  <button onclick="displayCounting(1,5)">7. Counting</button><br><br>
+  <button onclick="alert(calculateHypotenuse(3,4))">8. Hypotenuse</button><br><br>
+  <button onclick="alert(areaRectangle(5,6))">9. Area of Rectangle</button><br><br>
+  <button onclick="alert(isPalindrome('madam'))">10. Palindrome Check</button><br><br>
+  <button onclick="alert(capitalizeWords('the quick brown fox'))">11. Capitalize Words</button><br><br>
+  <button onclick="alert(longestWord('Web Development Tutorial'))">12. Longest Word</button><br><br>
+  <button onclick="alert(countOccurrences('JSResourceS.com','o'))">13. Count Occurrences</button><br><br>
+  <button onclick="calcCircumference(5)">14. Circumference</button>
+  <button onclick="calcArea(5)">14. Area</button>
+
+  <div id="output" style="margin-top:20px; font-weight:bold; color:blue;"></div> -->
+
+  <h2>JavaScript Assignments (Ch 43–48)</h2>
+
+  <!-- Q1:  -->
+  <h3>1. Alert on Link Click</h3>
+  <a href="#" onclick="showAlert()">Click Me</a>
+
+  <!-- Q2:  -->
+  <h3>2. Mobile Images</h3>
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSICc6aKfGt4ukndbUfpwHxRcVqWEFnKPtn4A&s" onclick="mobileAlert('Mobile 1 clicked!')">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuPHpSdfNeDZNgHvzwLobDXioZU0qoPJDSsA&s" onclick="mobileAlert('Mobile 2 clicked!')">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRadN5xbAw5onmn27Yd0GA545BdaMT9-lxqyw&s" onclick="mobileAlert('Mobile 3 clicked!')">
+
+  <!-- Q3:  -->
+  <h3>3. Student Records (Delete Row)</h3>
+  <table id="students">
+    <tr><th>Name</th><th>Action</th></tr>
+    <tr><td>Ali</td><td><button onclick="deleteRow(this)">Delete</button></td></tr>
+    <tr><td>Ayesha</td><td><button onclick="deleteRow(this)">Delete</button></td></tr>
+    <tr><td>Ahmed</td><td><button onclick="deleteRow(this)">Delete</button></td></tr>
+    <tr><td>Fatima</td><td><button onclick="deleteRow(this)">Delete</button></td></tr>
+    <tr><td>Bilal</td><td><button onclick="deleteRow(this)">Delete</button></td></tr>
+    <tr><td>Sara</td><td><button onclick="deleteRow(this)">Delete</button></td></tr>
+    <tr><td>Hamza</td><td><button onclick="deleteRow(this)">Delete</button></td></tr>
+    <tr><td>Zara</td><td><button onclick="deleteRow(this)">Delete</button></td></tr>
+    <tr><td>Usman</td><td><button onclick="deleteRow(this)">Delete</button></td></tr>
+    <tr><td>Maryam</td><td><button onclick="deleteRow(this)">Delete</button></td></tr>
+  </table>
+
+   Q4: 
+  <h3>4. Image Change on Hover</h3>
+  <img id="hoverImage" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtG-bQLwuZOAuGB6RsUEA9B2esU1qvvJ76Pg&s"
+       onmouseover="changeImage()" onmouseout="resetImage()">
+
+  Q5: 
+  <h3>5. Counter</h3>
+  <button onclick="increaseCounter()">Increase</button>
+  <button onclick="decreaseCounter()">Decrease</button>
+  <p id="counterValue">Counter: 0</p>
+
+
+
+    <script src="app.js"></script>
+
+</body> 
+</html>
